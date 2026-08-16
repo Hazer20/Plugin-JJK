@@ -1,0 +1,28 @@
+name: BreweryFragments
+version: '${version}'
+main: dev.jjk.breweryfragments.BreweryFragmentsPlugin
+api-version: '1.21'
+authors: [JJK]
+description: Mob-dropped fragments that craft into BreweryRecipes-compatible BreweryX completed recipes.
+depend:
+  - BreweryX
+  - BreweryRecipes
+commands:
+  breweryfragments:
+    description: BreweryFragments administration.
+    aliases: [bfrag]
+    permission: breweryfragments.admin
+    usage: /breweryfragments <reload|give|recipe>
+permissions:
+  breweryfragments.admin:
+    default: op
+    children:
+      breweryfragments.admin.reload: true
+      breweryfragments.admin.give: true
+      breweryfragments.admin.recipe: true
+  breweryfragments.admin.reload:
+    default: op
+  breweryfragments.admin.give:
+    default: op
+  breweryfragments.admin.recipe:
+    default: op
