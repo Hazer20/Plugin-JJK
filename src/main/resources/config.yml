@@ -1,0 +1,36 @@
+fragment:
+  material: PAPER
+  name: "<gold>Фрагмент рецепта"
+  lore:
+    - "<gray>Обрывок неизвестного рецепта."
+    - "<gray>На бумаге едва различимы"
+    - "<gray>следы старых записей."
+    - ""
+    - "<yellow>Соберите 8 фрагментов"
+    - "<yellow>и соедините их с пузырьком."
+  required: 8
+
+drops:
+  enabled: true
+  require-player-kill: true
+  amount: 1
+
+crafting:
+  bottle-material: GLASS_BOTTLE
+
+recipes:
+  prefer-undiscovered-recipes: false
+  blacklist: []
+  whitelist: []
+
+messages:
+  recipe-crafted:
+    - "<gold>✦ <yellow>Вы восстановили рецепт!</yellow> ✦"
+    - "<gray>Получен рецепт:</gray> <white>%recipe%</white>"
+  no-recipes:
+    - "<red>Нет доступных рецептов BreweryX."
+
+effects:
+  recipe-crafted:
+    sound: ENTITY_PLAYER_LEVELUP
+    particles: true
